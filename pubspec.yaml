@@ -1,5 +1,5 @@
 name: dolores_rally
-description: "A new Flutter project."
+description: "Rally de la Independencia con realidad aumentada para Dolores Hidalgo."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -30,10 +30,10 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-
-  # The following adds the Cupertino Icons font to your application.
-  # Use with the CupertinoIcons class for iOS style icons.
-  cupertino_icons: ^1.0.8
+  camera: ^0.11.0
+  geolocator: ^13.0.1
+  flutter_compass: ^0.8.1
+  shared_preferences: ^2.3.0
 
 dev_dependencies:
   flutter_test:
