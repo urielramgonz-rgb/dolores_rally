@@ -1,21 +1,4 @@
 # Rally de la Independencia AR
-
-Juego Flutter de exploración para Dolores Hidalgo: seis personajes, radar, indicación de cercanía, preguntas históricas y álbum de progreso. El modo demo permite probarlo sin salir del salón.
-
-## Diseño y estructura
-
-- Diseño de juego: [docs/diseno.md](docs/diseno.md).
-- `lib/dominio/`: coordenadas, apariciones, radar, reglas, modelos y contratos.
-- `lib/datos/`: fuentes GPS/brújula reales, simuladores y preferencias locales.
-- `lib/presentacion/`: ViewModel, inicio, rally, fondo de cámara y álbum.
-- `test/`: suite acumulada por área funcional.
-
-Los datos históricos y el centro geográfico son referencias de práctica. Deben revisarse con fuentes locales antes de usarse en clase.
-
-## Evidencias por ronda
-
-Las salidas rojas y verdes son capturas PNG de ejecuciones reales en la terminal integrada. Se muestran directamente aquí.
-
 1. **Ronda 0 — Preparación**
    - Dependencias del manual instaladas: `camera`, `geolocator`, `flutter_compass` y `shared_preferences`.
    - Permisos de cámara y ubicación para Android e iOS.
@@ -107,21 +90,3 @@ Las salidas rojas y verdes son capturas PNG de ejecuciones reales en la terminal
     - Verde: tres pruebas de widgets aprobadas.
 
       ![Ronda 11, verde: presentación](docs/evidencias/ronda-11/verde.png)
-
-## Ejecutar
-
-```powershell
-flutter pub get
-flutter test
-flutter run
-```
-
-El modo real requiere permisos de cámara y ubicación; el modo demo funciona con los controles de giro y caminata. Solo se guardan los IDs capturados y el mejor puntaje, nunca coordenadas.
-
-## Resultado acumulado
-
-La suite final contiene **53 pruebas** y `flutter analyze` termina sin problemas. `flutter build apk` también terminó correctamente y generó `build/app/outputs/flutter-apk/app-release.apk` (47.1 MB).
-
-La pantalla de inicio y el modo demo se abrieron en Chrome; se comprobó el radar, los personajes y los controles simulados. Como la cámara no se habilitó en esa sesión, se mostró el fondo de respaldo.
-
-**Pendiente de la ronda 12:** el manual pide probar el rally en un jardín con 4 o 5 compañeros y revisar el equilibrio del juego y la seguridad. Esa prueba presencial no se ha realizado. Tampoco se instaló el APK en un teléfono Android: no había un dispositivo ni emulador Android conectado.
