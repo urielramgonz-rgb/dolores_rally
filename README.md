@@ -90,3 +90,6 @@
     - Verde: tres pruebas de widgets aprobadas.
 
       ![Ronda 11, verde: presentación](docs/evidencias/ronda-11/verde.png)
+
+      <img width="950" height="1107" alt="image" src="https://github.com/user-attachments/assets/8d726c83-7517-47df-b7ca-2dae0886020f" />
+
